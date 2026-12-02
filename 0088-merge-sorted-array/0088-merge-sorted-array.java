@@ -1,8 +1,23 @@
 class Solution {
     public void merge(int[] nums1, int m, int[] nums2, int n) {
-        for(int i = 0; i < n; i++){
-            nums1[m + i] = nums2[i];
+        int first = m -1;
+        int second = n -1;
+        int ans = n +m -1;
+
+        while(first >= 0 && second >= 0){
+            if(nums1[first] > nums2[second]){
+                nums1[ans] = nums1[first];
+                first--;
+            }else{
+                nums1[ans] = nums2[second];
+                second--;
+            }
+            ans--;
         }
-        Arrays.sort(nums1);
+        while(second >= 0){
+            nums1[ans] = nums2[second];
+            ans--;
+            second--;
+        }
     }
 }
