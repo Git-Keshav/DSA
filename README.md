@@ -486,6 +486,7 @@ A collection of my LeetCode solutions organized by topic.
 | [0412-fizz-buzz](https://github.com/Git-Keshav/DSA/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/Git-Keshav/DSA/tree/master/0443-string-compression) |
 | [0678-valid-parenthesis-string](https://github.com/Git-Keshav/DSA/tree/master/0678-valid-parenthesis-string) |
+| [0796-rotate-string](https://github.com/Git-Keshav/DSA/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/Git-Keshav/DSA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Git-Keshav/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Git-Keshav/DSA/tree/master/0940-distinct-subsequences-ii) |
@@ -902,4 +903,8 @@ A collection of my LeetCode solutions organized by topic.
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Git-Keshav/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Git-Keshav/DSA/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
