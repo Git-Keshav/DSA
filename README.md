@@ -122,6 +122,7 @@ A collection of my LeetCode solutions organized by topic.
 | [2187-minimum-time-to-complete-trips](https://github.com/Git-Keshav/DSA/tree/master/2187-minimum-time-to-complete-trips) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Git-Keshav/DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Git-Keshav/DSA/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2256-minimum-average-difference](https://github.com/Git-Keshav/DSA/tree/master/2256-minimum-average-difference) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/Git-Keshav/DSA/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Git-Keshav/DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Git-Keshav/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -470,6 +471,7 @@ A collection of my LeetCode solutions organized by topic.
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Git-Keshav/DSA/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Git-Keshav/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/Git-Keshav/DSA/tree/master/1872-stone-game-viii) |
+| [2256-minimum-average-difference](https://github.com/Git-Keshav/DSA/tree/master/2256-minimum-average-difference) |
 | [2528-maximize-the-minimum-powered-city](https://github.com/Git-Keshav/DSA/tree/master/2528-maximize-the-minimum-powered-city) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Git-Keshav/DSA/tree/master/3312-sorted-gcd-pair-queries) |
 | [3904-smallest-stable-index-ii](https://github.com/Git-Keshav/DSA/tree/master/3904-smallest-stable-index-ii) |
