@@ -161,6 +161,7 @@ A collection of my LeetCode solutions organized by topic.
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Git-Keshav/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/Git-Keshav/DSA/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Git-Keshav/DSA/tree/master/3693-climbing-stairs-ii) |
+| [3701-compute-alternating-sum](https://github.com/Git-Keshav/DSA/tree/master/3701-compute-alternating-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Git-Keshav/DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Git-Keshav/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Git-Keshav/DSA/tree/master/3731-find-missing-elements) |
@@ -403,6 +404,7 @@ A collection of my LeetCode solutions organized by topic.
 | [3360-stone-removal-game](https://github.com/Git-Keshav/DSA/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Git-Keshav/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Git-Keshav/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3701-compute-alternating-sum](https://github.com/Git-Keshav/DSA/tree/master/3701-compute-alternating-sum) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Git-Keshav/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Binary Search
 |  |
