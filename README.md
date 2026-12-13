@@ -519,6 +519,7 @@ A collection of my LeetCode solutions organized by topic.
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Git-Keshav/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Git-Keshav/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Git-Keshav/DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1844-replace-all-digits-with-characters](https://github.com/Git-Keshav/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Git-Keshav/DSA/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Git-Keshav/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Git-Keshav/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
