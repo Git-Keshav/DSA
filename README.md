@@ -60,6 +60,7 @@ A collection of my LeetCode solutions organized by topic.
 | [0217-contains-duplicate](https://github.com/Git-Keshav/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Git-Keshav/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Git-Keshav/DSA/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/Git-Keshav/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/Git-Keshav/DSA/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Git-Keshav/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Git-Keshav/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -474,6 +475,7 @@ A collection of my LeetCode solutions organized by topic.
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Git-Keshav/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Git-Keshav/DSA/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/Git-Keshav/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/Git-Keshav/DSA/tree/master/0410-split-array-largest-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Git-Keshav/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1140-stone-game-ii](https://github.com/Git-Keshav/DSA/tree/master/1140-stone-game-ii) |
@@ -886,6 +888,7 @@ A collection of my LeetCode solutions organized by topic.
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Git-Keshav/DSA/tree/master/0303-range-sum-query-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Git-Keshav/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Git-Keshav/DSA/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
