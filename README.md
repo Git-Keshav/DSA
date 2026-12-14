@@ -111,6 +111,7 @@ A collection of my LeetCode solutions organized by topic.
 | [1652-defuse-the-bomb](https://github.com/Git-Keshav/DSA/tree/master/1652-defuse-the-bomb) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Git-Keshav/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1672-richest-customer-wealth](https://github.com/Git-Keshav/DSA/tree/master/1672-richest-customer-wealth) |
+| [1732-find-the-highest-altitude](https://github.com/Git-Keshav/DSA/tree/master/1732-find-the-highest-altitude) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Git-Keshav/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Git-Keshav/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Git-Keshav/DSA/tree/master/1870-minimum-speed-to-arrive-on-time) |
@@ -483,6 +484,7 @@ A collection of my LeetCode solutions organized by topic.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Git-Keshav/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Git-Keshav/DSA/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Git-Keshav/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1732-find-the-highest-altitude](https://github.com/Git-Keshav/DSA/tree/master/1732-find-the-highest-altitude) |
 | [1872-stone-game-viii](https://github.com/Git-Keshav/DSA/tree/master/1872-stone-game-viii) |
 | [2256-minimum-average-difference](https://github.com/Git-Keshav/DSA/tree/master/2256-minimum-average-difference) |
 | [2528-maximize-the-minimum-powered-city](https://github.com/Git-Keshav/DSA/tree/master/2528-maximize-the-minimum-powered-city) |
